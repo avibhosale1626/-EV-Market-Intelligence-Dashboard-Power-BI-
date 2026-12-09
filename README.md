@@ -1,6 +1,6 @@
 ⚡ EV Market Intelligence Dashboard (Power BI)
 
-https://github.com/avibhosale1626/-EV-Market-Intelligence-Dashboard-Power-BI-/blob/8336f079f2450d035feb5a752b64b25dd1eaf4ee/Screenshot%202026-12-09%20112954.png
+![image alt](https://github.com/avibhosale1626/-EV-Market-Intelligence-Dashboard-Power-BI-/blob/8336f079f2450d035feb5a752b64b25dd1eaf4ee/Screenshot%202026-12-09%20112954.png)
 
 📌 Executive Summary
 
